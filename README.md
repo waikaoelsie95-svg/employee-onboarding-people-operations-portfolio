@@ -1,76 +1,75 @@
 # Employee Onboarding & People Operations Portfolio
 
-**People Operations | Employee Onboarding | HR Operations | Process Improvement**
+## Overview
 
-Welcome to my People Operations portfolio.
+This portfolio demonstrates practical knowledge of employee onboarding, People Operations, HR administration, employee experience, and process improvement.
 
-I am an operations professional with experience in employee onboarding coordination, administrative operations, cross-functional collaboration, documentation management, and process improvement.
+It brings together structured workflows, operational documentation, coordination tools, and a practical case study designed to support a consistent employee experience throughout the employment lifecycle.
 
-This portfolio demonstrates my approach to designing structured employee onboarding processes that support operational efficiency, accountability, compliance, and a positive employee experience.
+The project uses SupportYourApp as an organisational context for an independently developed portfolio. It does not represent official company documentation or internal policies.
 
-## About This Project
+## Portfolio Objectives
 
-Using SupportYourApp as an organisational context, I independently developed an end-to-end employee onboarding framework covering the employee journey from recruitment handover through the first 90 days.
+- Build structured and repeatable employee onboarding processes.
+- Improve coordination between People Operations, Recruitment, Payroll, IT, and department managers.
+- Support accurate employee documentation and record management.
+- Establish clear ownership, accountability, and process controls.
+- Improve employee experience through structured communication and feedback.
+- Identify operational risks and opportunities for continuous improvement.
 
-The project brings together practical SOPs, operational trackers, communication templates, responsibility matrices, performance indicators, and process improvement frameworks.
+## Employee Onboarding and People Operations Documents
 
-These are independent portfolio resources, not official SupportYourApp policies or internal company documentation.
-
-## Portfolio Documents
-
-### 1. Employee Onboarding Operations
+### Onboarding Operations
 
 - [Employee Onboarding Checklist](people-operations/onboarding-checklist.md)
 - [Employee Onboarding Process SOP](people-operations/employee-onboarding-process-sop.md)
-- [Employee Onboarding Intake Form](employee-onboarding-intake-form.md)
+- [Employee Onboarding Intake Form](employee-onboarding-intake-form.md.)
 - [Employee Communication Templates](people-operations/employee-communication-templates.md)
 
-### 2. HR Administration and Employee Records
+### Employee Records and Compliance
 
 - [Employee Records Management and Compliance SOP](employee-records-management-and-compliance-sop.md)
 - [HRIS and IT Access Provisioning Workflow](hris-and-it-access-provisioning-workflow.md)
 
-### 3. Performance and Accountability
+### Planning and Coordination
 
-- [People Operations KPI Dashboard](people-operations-kpi-dashboard.md)
 - [Employee Onboarding RACI Matrix](employee-onboarding-raci-matrix.md)
+- [Employee Onboarding 30-60-90 Day Plan](employee-onboarding-30-60-90-day-plan.md)
 - [Employee Onboarding Risk Register](employee-onboarding-risk-register.md)
 
-### 4. Employee Experience and Development
+### Employee Experience and Performance
 
-- [Employee Onboarding Feedback and Evaluation Form](employee-onboarding-feedback-form.md)
-- [Employee Onboarding 30-60-90 Day Plan](employee-onboarding-30-60-90-day-plan.md)
+- [Employee Onboarding Feedback Form](employee-onboarding-feedback-form.md)
+- [People Operations KPI Dashboard](people-operations-kpi-dashboard.md)
 
-### 5. Strategy and Process Improvement
+### Process Improvement and Project Work
 
 - [Employee Onboarding Process Improvement Plan](employee-onboarding-process-improvement-plan.md)
 - [Employee Onboarding Project Case Study](employee-onboarding-project-case-study.md)
 
 ## Core Competencies Demonstrated
 
-- End-to-end employee onboarding coordination
-- Recruitment-to-HR handover
-- Employee documentation and records management
-- HRIS administration and IT provisioning coordination
-- Payroll and departmental coordination
-- Standard operating procedure development
+- Employee lifecycle administration
+- New-hire onboarding coordination
+- HR documentation and record management
+- HRIS and IT provisioning coordination
 - Cross-functional stakeholder management
-- RACI and operational accountability
-- KPI development and performance monitoring
-- Risk identification and mitigation
-- Employee experience and engagement
-- Process optimisation and continuous improvement
+- Process documentation and SOP development
+- Risk identification and operational controls
+- Employee communication and experience
+- Workflow improvement and operational reporting
+- KPI tracking and process evaluation
 
 ## My Approach
 
-I believe effective People Operations goes beyond completing administrative tasks.
+My approach to People Operations is built around consistency, accountability, confidentiality, and employee experience.
 
-It requires building reliable processes, maintaining accurate employee records, establishing clear ownership, coordinating stakeholders, and ensuring employees receive the support they need throughout their employment journey.
+I believe effective onboarding should go beyond completing administrative tasks. It should help employees understand their responsibilities, access the resources they need, connect with their teams, and become productive with confidence.
 
-My focus is on creating structured, scalable, and employee-centred operational processes.
+I focus on creating clear processes, maintaining accurate documentation, identifying operational gaps, and ensuring that stakeholders understand their responsibilities.
 
 ## Portfolio Disclaimer
 
-This portfolio is independently developed for professional demonstration. SupportYourApp is used as an organisational context based on my professional experience.
+This is an independently developed professional portfolio. SupportYourApp is used as an organisational context only. The documents do not represent official company policies, confidential materials, or verified internal procedures.
 
-The frameworks, workflows, KPIs, risks, and anticipated benefits presented here are illustrative. They do not represent official company policies, confidential processes, or independently verified organisational results.
+Any real-world implementation should be reviewed and approved by the relevant organisational stakeholders.
