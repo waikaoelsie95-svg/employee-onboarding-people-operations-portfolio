@@ -1,181 +1,258 @@
-# SaaS Customer Onboarding Playbook
-### A Practical B2B SaaS Implementation Framework
+# SupportYourApp | People Operations & Employee Onboarding Framework
 
-**Created by:** Elsie Nyawira Waikao  
-**Project Type:** Independent Professional Portfolio Project  
-**Industry:** SaaS / Customer Experience  
-**Framework:** 30-Day Customer Onboarding Journey
+### An End-to-End Employee Lifecycle, Onboarding and HR Operations Portfolio
+
+**Portfolio Author:** Elsie Nyawira Waikao  
+**Focus:** People Operations | Employee Onboarding | HR Operations | Employee Experience  
+**Organisational Context:** SupportYourApp  
+**Project Classification:** Independent Professional Portfolio Project
 
 ---
 
-## 1. Project Overview
+## 1. Overview
 
-This project demonstrates an end-to-end customer onboarding framework for a fictional B2B SaaS company, CloudDesk.
+This project demonstrates an end-to-end People Operations and Employee Onboarding framework within an international, remote-first customer experience organisation.
 
-CloudDesk provides customer support management software that enables businesses to manage customer enquiries, support teams, ticket workflows, and performance reporting.
+Using SupportYourApp as the organisational context, this portfolio explores how People Operations teams coordinate the employee lifecycle, maintain accurate employee records, facilitate onboarding, manage cross-functional dependencies and create structured employee experiences.
 
-The objective is to develop a structured onboarding experience that helps new customers transition from purchase to successful product adoption.
+The framework is designed to demonstrate practical knowledge of HR administration, employee onboarding, recruitment coordination, documentation management, compliance processes and operational efficiency.
 
-### Primary Objectives
+## 2. Project Objectives
 
-- Establish a smooth and predictable onboarding experience.
-- Understand customer requirements and business objectives.
-- Coordinate implementation activities across relevant teams.
-- Reduce onboarding friction and implementation delays.
-- Accelerate time-to-value.
-- Encourage product adoption and long-term customer retention.
+The framework aims to:
 
-## 2. Customer Onboarding Journey
+- Establish a consistent and structured employee onboarding experience.
+- Coordinate pre-employment and pre-boarding activities.
+- Maintain accurate employee records and documentation.
+- Facilitate identity and employment document verification.
+- Coordinate approvals and employee system access.
+- Align Recruitment, HR, Payroll, IT and department managers.
+- Support new-hire induction and organisational integration.
+- Monitor onboarding completion and employee experience.
+- Improve administrative efficiency through standardised processes.
 
-The onboarding process is divided into five key phases.
+## 3. Employee Lifecycle Framework
 
-| Phase | Timeline | Key Activities |
+The proposed employee lifecycle consists of seven stages.
+
+| Stage | Focus | Key Deliverable |
 |---|---|---|
-| Welcome & Discovery | Days 1–3 | Welcome communication, stakeholder introduction, requirements gathering |
-| Planning & Configuration | Days 4–7 | Implementation planning, account setup, workflow configuration |
-| Implementation | Days 8–14 | System configuration, integrations, testing and troubleshooting |
-| Training & Adoption | Days 15–21 | User training, knowledge transfer and adoption monitoring |
-| Review & Handover | Days 22–30 | Performance review, feedback, success planning and handover |
+| 1. Offer Acceptance | Candidate confirmation and handover | Confirmed employee record |
+| 2. Pre-boarding | Documentation and verification | Completed pre-boarding file |
+| 3. Administrative Setup | HR records, approvals and access | Employee system readiness |
+| 4. First-Day Onboarding | Welcome and induction | Completed induction |
+| 5. Role Integration | Department introduction and training | Role readiness |
+| 6. Early Employee Support | Feedback and check-ins | Onboarding progress review |
+| 7. Onboarding Completion | Final review and handover | Completed onboarding record |
 
-## 3. Phase One: Welcome & Discovery
+## 4. Phase One: Offer Acceptance & Recruitment Handover
 
-**Objective:** Establish a strong relationship with the customer and understand their business requirements.
-
-Key activities:
-
-- Send a personalised welcome email.
-- Introduce the assigned onboarding contact.
-- Schedule a discovery meeting.
-- Identify key stakeholders and decision-makers.
-- Understand existing customer support workflows.
-- Establish implementation expectations.
-- Document customer goals and success criteria.
-
-**Expected Deliverable:** Completed customer discovery document.
-
-## 4. Phase Two: Planning & Configuration
-
-**Objective:** Translate customer requirements into a structured implementation plan.
+**Objective:** Ensure a smooth transition from recruitment into People Operations.
 
 Key activities:
 
-- Create a customer implementation timeline.
-- Identify required integrations.
-- Confirm user roles and access requirements.
-- Coordinate account configuration.
-- Assign implementation responsibilities.
-- Identify potential risks and dependencies.
+- Receive confirmed candidate details from Recruitment.
+- Verify offer acceptance.
+- Confirm the employee's start date.
+- Capture job title, department and reporting manager.
+- Confirm employment arrangement and relevant contractual documentation.
+- Initiate the employee onboarding workflow.
+- Communicate next steps to the incoming employee.
 
-**Expected Deliverable:** Approved implementation plan.
+**Deliverable:** Confirmed employee onboarding record.
 
-## 5. Phase Three: Implementation
+## 5. Phase Two: Pre-boarding & Documentation
 
-**Objective:** Ensure the platform is configured and ready for customer use.
-
-Key activities:
-
-- Configure customer accounts.
-- Set up support teams and permissions.
-- Establish ticket categories and workflows.
-- Configure relevant integrations.
-- Conduct system testing.
-- Identify and resolve configuration issues.
-- Communicate implementation progress.
-
-**Expected Deliverable:** Configured and tested customer environment.
-
-## 6. Phase Four: Training & Adoption
-
-**Objective:** Equip customers with the knowledge and confidence to use the platform independently.
+**Objective:** Ensure all required employee documentation is received, reviewed and appropriately recorded before commencement.
 
 Key activities:
 
-- Conduct administrator training.
-- Deliver end-user training sessions.
-- Share product documentation and knowledge resources.
-- Demonstrate essential platform features.
-- Monitor initial platform usage.
-- Identify adoption challenges.
-- Provide additional guidance where necessary.
+- Send pre-boarding instructions.
+- Collect required personal and employment information.
+- Coordinate identity document verification.
+- Review employment documentation for completeness.
+- Track outstanding documents.
+- Coordinate relevant approvals.
+- Maintain secure and appropriately restricted employee records.
+- Communicate outstanding requirements to the employee.
 
-**Expected Deliverable:** Trained users and documented adoption progress.
+**Deliverable:** Completed and verified pre-boarding documentation checklist.
 
-## 7. Phase Five: Review & Handover
+## 6. Phase Three: HR Administration & System Provisioning
 
-**Objective:** Confirm onboarding completion and establish a foundation for ongoing customer success.
+**Objective:** Ensure the employee is administratively prepared to begin work.
 
 Key activities:
 
-- Review implementation objectives.
-- Assess initial product adoption.
-- Collect customer feedback.
-- Document outstanding issues.
-- Review agreed success criteria.
-- Introduce the ongoing Customer Success contact.
-- Establish the next 60–90-day success plan.
+- Create or update employee records in the HRIS.
+- Validate employee information.
+- Coordinate payroll information submission.
+- Initiate IT access requests.
+- Coordinate email and platform provisioning.
+- Confirm required software and communication tools.
+- Liaise with department managers regarding role-specific requirements.
+- Track pending approvals and access dependencies.
 
-**Expected Deliverable:** Completed onboarding review and customer success handover.
+**Deliverable:** Employee administrative and system readiness confirmation.
 
-## 8. Onboarding Success Metrics
+## 7. Phase Four: First-Day Onboarding & Induction
 
-The following are proposed measurement targets for this fictional onboarding framework, not actual customer results.
+**Objective:** Create a welcoming and organised first-day experience.
 
-| Metric | Illustrative Target |
+Key activities:
+
+- Welcome the new employee.
+- Introduce company policies and organisational expectations.
+- Coordinate company orientation.
+- Introduce relevant departments and stakeholders.
+- Explain communication channels and internal processes.
+- Confirm access to required systems.
+- Share employee handbooks and relevant resources.
+- Explain available employee support channels.
+
+**Deliverable:** Completed first-day induction record.
+
+## 8. Phase Five: Departmental Integration & Role Readiness
+
+**Objective:** Help employees understand their responsibilities and become productive within their respective teams.
+
+Key activities:
+
+- Coordinate introductions with department managers.
+- Confirm role expectations and responsibilities.
+- Facilitate role-specific training.
+- Share relevant SOPs and knowledge resources.
+- Confirm access to operational tools.
+- Track training completion.
+- Identify outstanding onboarding dependencies.
+
+**Deliverable:** Departmental onboarding and training completion record.
+
+## 9. Phase Six: Employee Experience & Early Support
+
+**Objective:** Identify onboarding challenges and support successful employee integration.
+
+Suggested check-in schedule:
+
+| Timeline | Focus |
 |---|---|
-| Onboarding completion | Within 30 days |
-| Stakeholder engagement | 100% of key stakeholders identified |
-| Training completion | 90% of designated users |
-| Initial product adoption | 80% of designated users active |
-| Customer satisfaction | 90% or higher |
-| Implementation milestone completion | 95% on schedule |
+| Day 1 | First-day experience |
+| Day 7 | Initial adjustment and access issues |
+| Day 14 | Training progress and early challenges |
+| Day 30 | Employee experience and role integration |
+| Day 60 | Performance support and development |
+| Day 90 | Probation progress and onboarding review |
 
-## 9. Risk Management
+Key activities:
 
-| Potential Risk | Mitigation Strategy |
+- Conduct structured employee check-ins.
+- Gather feedback on the onboarding experience.
+- Identify process gaps.
+- Coordinate outstanding administrative support.
+- Escalate employee concerns appropriately.
+- Document onboarding progress.
+
+**Deliverable:** Employee onboarding progress report.
+
+## 10. Phase Seven: Onboarding Completion
+
+**Objective:** Confirm completion of the onboarding process and transition into ongoing employee lifecycle support.
+
+Key activities:
+
+- Verify completion of mandatory onboarding activities.
+- Confirm documentation records are complete.
+- Validate system access and required training.
+- Confirm departmental integration.
+- Review employee feedback.
+- Document outstanding actions.
+- Update employee onboarding records.
+- Coordinate relevant handover to ongoing HR support.
+
+**Deliverable:** Employee onboarding completion record.
+
+## 11. Cross-Functional Collaboration
+
+Effective People Operations depends on clear coordination between departments.
+
+| Department | Key Responsibility |
 |---|---|
-| Delayed customer responses | Proactive reminders and clear deadlines |
-| Incomplete requirements | Structured discovery questionnaire |
-| Integration difficulties | Early technical assessment and escalation |
-| Low user engagement | Targeted training and stakeholder involvement |
-| Delayed implementation | Milestone tracking and regular progress reviews |
+| Recruitment | Candidate handover and offer acceptance |
+| People Operations | Employee onboarding coordination and records |
+| HR | Policies, employee relations and HR processes |
+| Payroll | Employee payroll information and setup |
+| IT | Account creation and system access |
+| Department Managers | Role expectations and team integration |
+| Learning & Development | Training and knowledge transfer |
 
-## 10. Tools & Resources
+## 12. People Operations Performance Metrics
 
-Suggested tools for managing the onboarding process:
+The following are proposed indicators for evaluating the effectiveness of the onboarding framework.
 
-- HubSpot: Customer relationship management.
-- Jira: Implementation task tracking.
-- Slack: Internal communication.
-- Google Workspace: Documentation and collaboration.
-- Zoom: Customer discovery and training sessions.
-- Zendesk: Support documentation and customer issue management.
+| KPI | What It Measures |
+|---|---|
+| Onboarding Completion Rate | Percentage of completed onboarding activities |
+| Documentation Completion | Accuracy and completeness of employee records |
+| Time to Readiness | Time required to prepare an employee for work |
+| System Access Readiness | Timely availability of required systems |
+| Training Completion | Completion of mandatory learning activities |
+| New-Hire Satisfaction | Employee perception of onboarding |
+| Onboarding Process Compliance | Adherence to internal procedures |
+| 90-Day Retention | Employee retention during the initial employment period |
 
-## 11. Expected Business Impact
+Targets should be established based on organisational requirements and actual baseline performance.
 
-A structured onboarding process can help organisations:
+## 13. Risk Management
 
-- Reduce implementation friction.
-- Improve customer confidence.
-- Increase early product adoption.
-- Establish clear accountability.
-- Improve communication between internal teams and customers.
-- Create a stronger foundation for retention and expansion.
+| Risk | Potential Impact | Mitigation |
+|---|---|---|
+| Delayed document submission | Incomplete employee records | Automated reminders and tracking |
+| Incorrect employee information | Payroll or HR administration errors | Verification and data validation |
+| Delayed system provisioning | Reduced employee readiness | Early IT coordination |
+| Unclear departmental responsibilities | Onboarding delays | Defined ownership and handovers |
+| Incomplete induction | Poor employee integration | Structured induction checklist |
+| Missed onboarding activities | Process non-compliance | Milestone tracking and follow-ups |
 
-## 12. Project Learning Outcomes
+## 14. Expected Business Outcomes
 
-Through this project, I demonstrate my understanding of:
+A structured People Operations framework can contribute to:
 
-- End-to-end SaaS customer onboarding.
-- Customer discovery and requirements gathering.
-- Implementation planning and coordination.
-- Stakeholder communication.
-- User training and product adoption.
-- Customer success measurement.
-- Risk identification and escalation.
-- Cross-functional collaboration.
+- More consistent employee onboarding.
+- Improved administrative accuracy.
+- Reduced onboarding delays.
+- Better cross-functional coordination.
+- Improved employee experience.
+- More reliable HR documentation.
+- Clearer accountability.
+- Better visibility into onboarding performance.
+
+These are intended outcomes of the proposed framework, not measured results.
+
+## 15. Professional Capabilities Demonstrated
+
+This portfolio demonstrates practical knowledge of:
+
+- Employee lifecycle administration.
+- Full-cycle employee onboarding coordination.
+- Recruitment and HR handovers.
+- Employee documentation and verification.
+- HRIS administration.
+- Payroll and IT coordination.
+- Employee induction and integration.
+- Cross-functional stakeholder management.
+- Process documentation and SOP development.
+- People Operations reporting and analytics.
+- Employee experience improvement.
+- Workflow optimisation and AI-assisted productivity.
 
 ---
 
-**Author:** Elsie Nyawira Waikao  
-**Portfolio:** Independent Professional Development Project  
-**Focus:** Customer Success | SaaS Onboarding | Implementation | Operations
+## About This Project
+
+This is an independently developed professional portfolio project informed by my experience in onboarding coordination, documentation management, verification, approvals, system provisioning and cross-functional operations.
+
+It demonstrates how I approach employee onboarding as a structured operational process, balancing employee experience, administrative accuracy, compliance and organisational readiness.
+
+**Author:** Elsie Nyawira Waikao
+
+**Career Interests:** People Operations | Employee Onboarding | HR Operations | Employee Experience | Recruitment Coordination
