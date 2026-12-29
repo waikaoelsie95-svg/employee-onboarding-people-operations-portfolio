@@ -1,0 +1,104 @@
+# Customer Onboarding Execution Checklist
+
+**Project:** CloudDesk SaaS Customer Implementation  
+**Owner:** Customer Onboarding Specialist  
+**Duration:** 30 Days  
+**Status:** Illustrative Project Template
+
+---
+
+## Phase 1: Welcome & Discovery (Days 1–3)
+
+| Task | Owner | Priority | Status |
+|---|---|---|---|
+| Send customer welcome email | Onboarding Specialist | High | Not Started |
+| Introduce onboarding contact | Onboarding Specialist | High | Not Started |
+| Identify customer stakeholders | Onboarding Specialist | High | Not Started |
+| Schedule discovery meeting | Onboarding Specialist | High | Not Started |
+| Conduct requirements assessment | Onboarding Specialist | High | Not Started |
+| Document business objectives | Onboarding Specialist | High | Not Started |
+| Confirm implementation expectations | Customer + Onboarding | High | Not Started |
+
+**Completion criteria:** Customer requirements, stakeholders and implementation objectives are documented.
+
+## Phase 2: Planning & Configuration (Days 4–7)
+
+| Task | Owner | Priority | Status |
+|---|---|---|---|
+| Prepare implementation roadmap | Onboarding Specialist | High | Not Started |
+| Confirm technical requirements | Technical Team | High | Not Started |
+| Create customer account | Technical Team | High | Not Started |
+| Configure user permissions | Technical Team | High | Not Started |
+| Confirm integration requirements | Technical Team | Medium | Not Started |
+| Validate configuration | Onboarding Specialist | High | Not Started |
+| Obtain customer approval | Customer Stakeholder | High | Not Started |
+
+**Completion criteria:** Implementation plan approved and initial configuration completed.
+
+## Phase 3: Implementation (Days 8–14)
+
+| Task | Owner | Priority | Status |
+|---|---|---|---|
+| Configure ticket management workflows | Technical Team | High | Not Started |
+| Set up support categories | Technical Team | High | Not Started |
+| Configure integrations | Technical Team | High | Not Started |
+| Conduct functionality testing | Technical Team | High | Not Started |
+| Resolve configuration issues | Technical Team | High | Not Started |
+| Share implementation updates | Onboarding Specialist | Medium | Not Started |
+| Obtain implementation sign-off | Customer Stakeholder | High | Not Started |
+
+**Completion criteria:** Platform configuration tested and approved.
+
+## Phase 4: Training & Adoption (Days 15–21)
+
+| Task | Owner | Priority | Status |
+|---|---|---|---|
+| Schedule administrator training | Onboarding Specialist | High | Not Started |
+| Conduct administrator training | Onboarding Specialist | High | Not Started |
+| Conduct end-user training | Onboarding Specialist | High | Not Started |
+| Share user guides | Onboarding Specialist | Medium | Not Started |
+| Monitor initial product usage | Customer Success Manager | High | Not Started |
+| Identify adoption challenges | Customer Success Manager | High | Not Started |
+| Provide additional guidance | Onboarding Specialist | Medium | Not Started |
+
+**Completion criteria:** Designated users trained and initial adoption reviewed.
+
+## Phase 5: Review & Handover (Days 22–30)
+
+| Task | Owner | Priority | Status |
+|---|---|---|---|
+| Review onboarding objectives | Onboarding Specialist | High | Not Started |
+| Evaluate initial product adoption | Customer Success Manager | High | Not Started |
+| Collect customer feedback | Customer Success Manager | High | Not Started |
+| Document outstanding issues | Onboarding Specialist | Medium | Not Started |
+| Prepare onboarding completion report | Onboarding Specialist | High | Not Started |
+| Conduct customer handover | Onboarding + CSM | High | Not Started |
+| Develop 60–90-day success plan | Customer Success Manager | High | Not Started |
+
+**Completion criteria:** Customer onboarding formally completed and ongoing success ownership established.
+
+---
+
+## Escalation Guidelines
+
+| Situation | Escalation Owner | Recommended Action |
+|---|---|---|
+| Delayed customer requirements | Onboarding Specialist | Contact customer stakeholder |
+| Technical configuration failure | Technical Team Lead | Initiate technical investigation |
+| Integration blockers | Implementation Lead | Review dependencies |
+| Low user engagement | Customer Success Manager | Arrange targeted engagement |
+| Missed implementation milestone | Onboarding Manager | Review timeline and recovery plan |
+
+## Project Governance
+
+**Communication frequency:**
+- Internal implementation updates: Twice weekly.
+- Customer progress updates: Weekly.
+- Critical blockers: Escalated immediately.
+- Implementation review: At key milestones.
+
+**Important:** Task owners, timelines and status indicators should be updated throughout the onboarding process.
+
+---
+
+**company name withheld due to legal binding agreements**
