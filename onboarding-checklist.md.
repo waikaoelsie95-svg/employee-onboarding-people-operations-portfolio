@@ -1,104 +1,202 @@
-# Customer Onboarding Execution Checklist
+# Employee Onboarding Checklist
+# Employee Onboarding Checklist
 
-**Project:** CloudDesk SaaS Customer Implementation  
-**Owner:** Customer Onboarding Specialist  
-**Duration:** 30 Days  
-**Status:** Illustrative Project Template
+## Purpose
+A structured operational checklist for coordinating the employee onboarding journey, from offer acceptance through the first 90 days of employment.
 
----
+This framework is designed to support consistency, accountability, compliance, employee readiness and a positive new-hire experience.
 
-## Phase 1: Welcome & Discovery (Days 1–3)
+## 1. Offer Acceptance and Recruitment Handover
 
-| Task | Owner | Priority | Status |
-|---|---|---|---|
-| Send customer welcome email | Onboarding Specialist | High | Not Started |
-| Introduce onboarding contact | Onboarding Specialist | High | Not Started |
-| Identify customer stakeholders | Onboarding Specialist | High | Not Started |
-| Schedule discovery meeting | Onboarding Specialist | High | Not Started |
-| Conduct requirements assessment | Onboarding Specialist | High | Not Started |
-| Document business objectives | Onboarding Specialist | High | Not Started |
-| Confirm implementation expectations | Customer + Onboarding | High | Not Started |
+- [ ] Receive confirmation of accepted offer.
+- [ ] Confirm employee name, role, department and reporting manager.
+- [ ] Confirm agreed start date and employment arrangement.
+- [ ] Receive the completed recruitment-to-People Operations handover.
+- [ ] Identify role-specific onboarding requirements.
+- [ ] Confirm relevant internal approvals.
+- [ ] Assign an onboarding coordinator.
 
-**Completion criteria:** Customer requirements, stakeholders and implementation objectives are documented.
+## 2. Pre-boarding
 
-## Phase 2: Planning & Configuration (Days 4–7)
+- [ ] Send welcome communication.
+- [ ] Share start-date information and reporting instructions.
+- [ ] Provide a list of required employment documentation.
+- [ ] Track receipt of required documents.
+- [ ] Verify submitted documentation through approved procedures.
+- [ ] Follow up on missing or incomplete information.
+- [ ] Confirm onboarding schedule with the hiring manager.
 
-| Task | Owner | Priority | Status |
-|---|---|---|---|
-| Prepare implementation roadmap | Onboarding Specialist | High | Not Started |
-| Confirm technical requirements | Technical Team | High | Not Started |
-| Create customer account | Technical Team | High | Not Started |
-| Configure user permissions | Technical Team | High | Not Started |
-| Confirm integration requirements | Technical Team | Medium | Not Started |
-| Validate configuration | Onboarding Specialist | High | Not Started |
-| Obtain customer approval | Customer Stakeholder | High | Not Started |
+## 3. HR Administration and Employee Records
 
-**Completion criteria:** Implementation plan approved and initial configuration completed.
+- [ ] Create or update the employee profile in the HRIS.
+- [ ] Verify that required employee information is complete.
+- [ ] Confirm employment documentation is properly filed.
+- [ ] Coordinate contract and policy acknowledgement.
+- [ ] Confirm payroll registration requirements.
+- [ ] Coordinate submission of approved payroll information.
+- [ ] Restrict access to confidential employee records.
 
-## Phase 3: Implementation (Days 8–14)
+## 4. IT Access and Equipment Provisioning
 
-| Task | Owner | Priority | Status |
-|---|---|---|---|
-| Configure ticket management workflows | Technical Team | High | Not Started |
-| Set up support categories | Technical Team | High | Not Started |
-| Configure integrations | Technical Team | High | Not Started |
-| Conduct functionality testing | Technical Team | High | Not Started |
-| Resolve configuration issues | Technical Team | High | Not Started |
-| Share implementation updates | Onboarding Specialist | Medium | Not Started |
-| Obtain implementation sign-off | Customer Stakeholder | High | Not Started |
+- [ ] Submit approved system-access requests.
+- [ ] Confirm required software and platform access.
+- [ ] Coordinate equipment allocation where applicable.
+- [ ] Confirm access permissions with the relevant department.
+- [ ] Verify that access is available by the employee's start date.
+- [ ] Escalate outstanding access or equipment issues.
 
-**Completion criteria:** Platform configuration tested and approved.
+## 5. First-Day Induction
 
-## Phase 4: Training & Adoption (Days 15–21)
+- [ ] Welcome the employee.
+- [ ] Introduce the employee to the team and reporting manager.
+- [ ] Explain company structure and key internal contacts.
+- [ ] Share relevant policies and workplace procedures.
+- [ ] Explain communication channels and collaboration tools.
+- [ ] Review the onboarding schedule.
+- [ ] Confirm that the employee can access essential systems.
 
-| Task | Owner | Priority | Status |
-|---|---|---|---|
-| Schedule administrator training | Onboarding Specialist | High | Not Started |
-| Conduct administrator training | Onboarding Specialist | High | Not Started |
-| Conduct end-user training | Onboarding Specialist | High | Not Started |
-| Share user guides | Onboarding Specialist | Medium | Not Started |
-| Monitor initial product usage | Customer Success Manager | High | Not Started |
-| Identify adoption challenges | Customer Success Manager | High | Not Started |
-| Provide additional guidance | Onboarding Specialist | Medium | Not Started |
+## 6. Departmental Integration and Training
 
-**Completion criteria:** Designated users trained and initial adoption reviewed.
+- [ ] Confirm role expectations with the hiring manager.
+- [ ] Arrange role-specific training.
+- [ ] Introduce relevant stakeholders and collaborators.
+- [ ] Share team documentation and knowledge resources.
+- [ ] Confirm training milestones and responsibilities.
+- [ ] Track completion of mandatory training.
+- [ ] Escalate barriers affecting role readiness.
 
-## Phase 5: Review & Handover (Days 22–30)
+## 7. Employee Check-ins
 
-| Task | Owner | Priority | Status |
-|---|---|---|---|
-| Review onboarding objectives | Onboarding Specialist | High | Not Started |
-| Evaluate initial product adoption | Customer Success Manager | High | Not Started |
-| Collect customer feedback | Customer Success Manager | High | Not Started |
-| Document outstanding issues | Onboarding Specialist | Medium | Not Started |
-| Prepare onboarding completion report | Onboarding Specialist | High | Not Started |
-| Conduct customer handover | Onboarding + CSM | High | Not Started |
-| Develop 60–90-day success plan | Customer Success Manager | High | Not Started |
+- [ ] Day 1: Confirm access, induction and initial support.
+- [ ] Day 7: Review the employee's initial experience.
+- [ ] Day 14: Identify training gaps and outstanding issues.
+- [ ] Day 30: Review progress and role integration.
+- [ ] Day 60: Assess development and ongoing support needs.
+- [ ] Day 90: Review onboarding experience and transition into normal operations.
 
-**Completion criteria:** Customer onboarding formally completed and ongoing success ownership established.
+## 8. Onboarding Completion
 
----
+- [ ] Confirm required documentation is complete.
+- [ ] Confirm essential system access is operational.
+- [ ] Verify mandatory training completion.
+- [ ] Confirm the employee has met the relevant onboarding milestones.
+- [ ] Record outstanding issues and assigned owners.
+- [ ] Obtain relevant manager confirmation.
+- [ ] Update onboarding status in the approved tracking system.
+- [ ] Capture employee feedback for process improvement.
 
-## Escalation Guidelines
+## Operational Tracking Fields
 
-| Situation | Escalation Owner | Recommended Action |
-|---|---|---|
-| Delayed customer requirements | Onboarding Specialist | Contact customer stakeholder |
-| Technical configuration failure | Technical Team Lead | Initiate technical investigation |
-| Integration blockers | Implementation Lead | Review dependencies |
-| Low user engagement | Customer Success Manager | Arrange targeted engagement |
-| Missed implementation milestone | Onboarding Manager | Review timeline and recovery plan |
+Each onboarding activity should be tracked using:
 
-## Project Governance
+| Field | Purpose |
+|---|---|
+| Task | Activity to be completed |
+| Responsible owner | Person or department accountable |
+| Due date | Expected completion date |
+| Status | Not started, In progress, Completed or Blocked |
+| Dependencies | Approvals or tasks required first |
+| Notes | Relevant updates or escalation details |
 
-**Communication frequency:**
-- Internal implementation updates: Twice weekly.
-- Customer progress updates: Weekly.
-- Critical blockers: Escalated immediately.
-- Implementation review: At key milestones.
+## Important Note
 
-**Important:** Task owners, timelines and status indicators should be updated throughout the onboarding process.
+## Purpose
+A structured operational checklist for coordinating the employee onboarding journey, from offer acceptance through the first 90 days of employment.
 
----
+This framework is designed to support consistency, accountability, compliance, employee readiness and a positive new-hire experience.
 
-**company name withheld due to legal binding agreements**
+## 1. Offer Acceptance and Recruitment Handover
+
+- [ ] Receive confirmation of accepted offer.
+- [ ] Confirm employee name, role, department and reporting manager.
+- [ ] Confirm agreed start date and employment arrangement.
+- [ ] Receive the completed recruitment-to-People Operations handover.
+- [ ] Identify role-specific onboarding requirements.
+- [ ] Confirm relevant internal approvals.
+- [ ] Assign an onboarding coordinator.
+
+## 2. Pre-boarding
+
+- [ ] Send welcome communication.
+- [ ] Share start-date information and reporting instructions.
+- [ ] Provide a list of required employment documentation.
+- [ ] Track receipt of required documents.
+- [ ] Verify submitted documentation through approved procedures.
+- [ ] Follow up on missing or incomplete information.
+- [ ] Confirm onboarding schedule with the hiring manager.
+
+## 3. HR Administration and Employee Records
+
+- [ ] Create or update the employee profile in the HRIS.
+- [ ] Verify that required employee information is complete.
+- [ ] Confirm employment documentation is properly filed.
+- [ ] Coordinate contract and policy acknowledgement.
+- [ ] Confirm payroll registration requirements.
+- [ ] Coordinate submission of approved payroll information.
+- [ ] Restrict access to confidential employee records.
+
+## 4. IT Access and Equipment Provisioning
+
+- [ ] Submit approved system-access requests.
+- [ ] Confirm required software and platform access.
+- [ ] Coordinate equipment allocation where applicable.
+- [ ] Confirm access permissions with the relevant department.
+- [ ] Verify that access is available by the employee's start date.
+- [ ] Escalate outstanding access or equipment issues.
+
+## 5. First-Day Induction
+
+- [ ] Welcome the employee.
+- [ ] Introduce the employee to the team and reporting manager.
+- [ ] Explain company structure and key internal contacts.
+- [ ] Share relevant policies and workplace procedures.
+- [ ] Explain communication channels and collaboration tools.
+- [ ] Review the onboarding schedule.
+- [ ] Confirm that the employee can access essential systems.
+
+## 6. Departmental Integration and Training
+
+- [ ] Confirm role expectations with the hiring manager.
+- [ ] Arrange role-specific training.
+- [ ] Introduce relevant stakeholders and collaborators.
+- [ ] Share team documentation and knowledge resources.
+- [ ] Confirm training milestones and responsibilities.
+- [ ] Track completion of mandatory training.
+- [ ] Escalate barriers affecting role readiness.
+
+## 7. Employee Check-ins
+
+- [ ] Day 1: Confirm access, induction and initial support.
+- [ ] Day 7: Review the employee's initial experience.
+- [ ] Day 14: Identify training gaps and outstanding issues.
+- [ ] Day 30: Review progress and role integration.
+- [ ] Day 60: Assess development and ongoing support needs.
+- [ ] Day 90: Review onboarding experience and transition into normal operations.
+
+## 8. Onboarding Completion
+
+- [ ] Confirm required documentation is complete.
+- [ ] Confirm essential system access is operational.
+- [ ] Verify mandatory training completion.
+- [ ] Confirm the employee has met the relevant onboarding milestones.
+- [ ] Record outstanding issues and assigned owners.
+- [ ] Obtain relevant manager confirmation.
+- [ ] Update onboarding status in the approved tracking system.
+- [ ] Capture employee feedback for process improvement.
+
+## Operational Tracking Fields
+
+Each onboarding activity should be tracked using:
+
+| Field | Purpose |
+|---|---|
+| Task | Activity to be completed |
+| Responsible owner | Person or department accountable |
+| Due date | Expected completion date |
+| Status | Not started, In progress, Completed or Blocked |
+| Dependencies | Approvals or tasks required first |
+| Notes | Relevant updates or escalation details |
+
+## Important Note
+
+This is an independently developed portfolio framework. It uses illustrative processes and does not represent official SupportYourApp policies or confidential internal procedures. Actual employee information and identity documents must be stored only in approved, access-controlled systems.
